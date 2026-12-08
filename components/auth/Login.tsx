@@ -1,7 +1,6 @@
 'use client'
 
-import { startGithubLogin, startGoogleLogin } from '@/lib/auth'
-import { useAuthActions } from '@/lib/auth/Provider'
+import { startGithubLogin, startGoogleLogin, useAuthActions } from '@/lib/auth'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useState } from 'react'
 
